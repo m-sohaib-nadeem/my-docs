@@ -1,0 +1,83 @@
+{
+  "$schema": "https://anlyon.dev/schemas/site.v1.json",
+  "name": "Acme Cloud",
+  "theme": "vega",
+  "themeOverrides": {
+    "primary": "#5b8cff",
+    "radius": "md"
+  },
+  "favicon": "/public/favicon.png",
+  "navbar": {
+    "links": [
+      { "label": "Changelog", "href": "/guides/changelog" },
+      { "label": "GitHub", "href": "https://github.com/acme/cloud" }
+    ],
+    "cta": {
+      "label": "Sign up",
+      "href": "https://acme.example.com/signup",
+      "style": "primary"
+    }
+  },
+  "sidebar": [
+    {
+      "group": "Getting started",
+      "pages": [
+        "introduction",
+        "guides/quickstart",
+        "guides/installation"
+      ]
+    },
+    {
+      "group": "Guides",
+      "pages": [
+        "guides/deployment",
+        "guides/configuration",
+        "guides/changelog"
+      ]
+    },
+    {
+      "group": "Components",
+      "pages": [
+        "components/callouts",
+        "components/cards-and-steps",
+        "components/code-and-frames"
+      ]
+    },
+    {
+      "group": "API",
+      "pages": [
+        "api/authentication",
+        "api/errors"
+      ]
+    }
+  ],
+  "footer": {
+    "social": {
+      "github": "acme/cloud",
+      "x": "acmecloud"
+    },
+    "columns": [
+      {
+        "title": "Product",
+        "links": [
+          { "label": "Pricing", "href": "https://acme.example.com/pricing" },
+          { "label": "Status", "href": "https://status.acme.example.com" }
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          { "label": "About", "href": "https://acme.example.com/about" },
+          { "label": "Careers", "href": "https://acme.example.com/careers" }
+        ]
+      }
+    ],
+    "copyright": "© 2026 Acme Cloud"
+  },
+  "search": { "enabled": true },
+  "ai": { "enabled": false, "model": "auto" },
+  "redirects": [
+    { "from": "/start", "to": "/guides/quickstart" }
+  ],
+  "analytics": { "anlyon": true }
+}
